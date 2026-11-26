@@ -1,13 +1,13 @@
 {
-  "version": "3.0.0-beta.48",
+  "version": "3.0.0-beta.49",
   "description": "The Velora terminal app — agents, missions, and automations from your shell.",
   "homepage": "https://runvelora.app",
   "license": "Unlicense",
   "notes": "Unsigned build: SmartScreen may confirm on first run. Then 'velora login' and 'velora' to start.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Mehxeo/Velora/releases/download/v3.0.0-beta.48/velora-cli-windows-x64.zip",
-      "hash": "70eaf0bd13c01966a10d0fc32600eb8288341d2fb6c58a64e734e19e17bb1c9a"
+      "url": "https://github.com/Mehxeo/Velora/releases/download/v3.0.0-beta.49/velora-cli-windows-x64.zip",
+      "hash": "155e71a54044e507ff81797875899bc2eababab889161a745d6042293819499d"
     }
   },
   "bin": [
